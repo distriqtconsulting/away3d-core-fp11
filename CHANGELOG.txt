@@ -242,3 +242,9 @@
 - Fix for play method on animators to restart stopped animations when playing the same state
 - Fix to duration property for non-looping animations
 - Updates to AWD and 3DS parser to allow class instance reuse on multiple assets.
+
+4.1.7
+- Added OrthoSegmentMaterial and OrthoSegmentPass for use with orthographic lenses
+- Fixed View3D width and height settings for shared Stage3D contexts
+- Corrected Mesh.getSubMeshForSubGeometry() to accept ISubGeometry
+- Established getRenderSceneTransform() on the IRenderable interface

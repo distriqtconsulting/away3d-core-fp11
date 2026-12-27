@@ -79,4 +79,4 @@ ant clean
 
 ## License
 
-Away3D is distributed under the **Apache License, Version 2.0**. See [away3d-license.txt](away3d-license.txt) for full details.
+Away3D is distributed under the **Apache License, Version 2.0**. See [LICENSE](LICENSE) for full details.
